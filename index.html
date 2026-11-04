@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest - Shopping products, better price</title>
+
+    <!-- Bootstrap CSS & Icons -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Site Header Section -->
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg container">
+            <a class="navbar-brand logo" href="#"><i class="bi bi-cart4"></i>ShopNest</a>
+
+            <!-- Cart Icon -->
+            <a class="cart-link order-lg-last ms-auto ms-lg-3 me-3 me-lg-0" href="#">
+                <i class="bi bi-cart3"><span class="cart-count">4</span></i>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#top">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#newsletter">Newsletter</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                
+                <!-- Search Form -->
+                <form class="search-form d-flex me-lg-3 mb-2 mb-lg-0">
+                    <input type="search" class="form-control" placeholder="Search for products">
+                    <button class="btn btn-search" type="submit"><i class="bi bi-search"></i></button>
+                </form>                
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+     <main id="top">
+
+        <!-- Banner Section -->
+        <section class="hero d-flex align-items-center">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 id="hero-title">Everything you need, at prices that make sense.</h1>
+                    <p class="hero-content">Fresh arrivals in electronics, clothing, footwear and books, with new deals every week.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#products" class="btn btn-brand btn-lg">Shop Now</a>
+                        <a href="#products" class="btn btn-outline-light btn-lg">View Deals</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Section -->
+        <section id="products" class="product-section">
+            <div class="container">
+                <h2 class="section-title">Featured Products</h2>
+                <p class="section-description">Hand-picked items with the biggest savings this week.</p>
+
+                <div class="row g-4">
+                    
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="product-card h-100">
+                            <div class="product-img img-1"><span class="badge-sale">-33%</span><i class="bi bi-headphones"></i></div>
+                            <div class="product-body">
+                                <h3 class="product-name">Wireless Headphones</h3>
+                                <div class="stars" aria-label="Rated 4.5 out of 5">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <p class="price"><del>&#8377;2,999</del> <strong>&#8377;1,999</strong></p>
+                                <button class="btn btn-brand w-100">Add to cart</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="product-card h-100">
+                            <div class="product-img img-2"><span class="badge-sale">-25%</span><i class="bi bi-watch"></i></div>
+                            <div class="product-body">
+                                <h3 class="product-name">Fitness Smartwatch</h3>
+                                <div class="stars" aria-label="Rated 4.5 out of 5">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                                    <span>(4)</span>
+                                </div>
+                                <p class="price"><del>&#8377;4,500</del> <strong>&#8377;3,499</strong></p>
+                                <button class="btn btn-brand w-100">Add to cart</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="product-card h-100">
+                            <div class="product-img img-3"><span class="badge-sale">-40%</span><i class="bi bi-person-walking"></i></div>
+                            <div class="product-body">
+                                <h3 class="product-name">Casual Shoe</h3>
+                                <div class="stars" aria-label="Rated 4.5 out of 5">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <p class="price"><del>&#8377;2,499</del> <strong>&#8377;1,499</strong></p>
+                                <button class="btn btn-brand w-100">Add to cart</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="product-card h-100">
+                            <div class="product-img img-4"><span class="badge-sale">-30%</span><i class="bi bi-speaker"></i></div>
+                            <div class="product-body">
+                                <h3 class="product-name">Bluetooth Speaker</h3>
+                                <div class="stars" aria-label="Rated 4.5 out of 5">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    <span>(5.0)</span>
+                                </div>
+                                <p class="price"><del>&#8377;6,999</del> <strong>&#8377;4,999</strong></p>
+                                <button class="btn btn-brand w-100">Add to cart</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="product-card h-100">
+                            <div class="product-img img-5"><span class="badge-sale">-20%</span><i class="bi bi-palette-fill"></i></div>
+                            <div class="product-body">
+                                <h3 class="product-name">Drawing Kits</h3>
+                                <div class="stars" aria-label="Rated 4.5 out of 5">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                                    <span>(4.0)</span>
+                                </div>
+                                <p class="price"><del>&#8377;1,999</del> <strong>&#8377;1,499</strong></p>
+                                <button class="btn btn-brand w-100">Add to cart</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="product-card h-100">
+                            <div class="product-img img-6"><span class="badge-sale">-35%</span><i class="bi bi-keyboard"></i></div>
+                            <div class="product-body">
+                                <h3 class="product-name">Wireless Keyboard</h3>
+                                <div class="stars" aria-label="Rated 4.5 out of 5">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i>
+                                    <span>(3.5)</span>
+                                </div>
+                                <p class="price"><del>&#8377;1,599</del> <strong>&#8377;999</strong></p>
+                                <button class="btn btn-brand w-100">Add to cart</button>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Category -->
+        <section id="categories" class="category-section">
+            <div class="container">
+                <h2 id="cat-title" class="section-title">Shop by category</h2>
+                <p class="section-description">Jump straight to what you're looking for.</p>
+                
+                <div class="row g-3 g-md-4">
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="category-tile category-electronics"><i class="bi bi-laptop"></i><span>Electronics</span></a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="category-tile category-clothing"><i class="bi bi-person-standing-dress"></i><span>Clothing</span></a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="category-tile category-footwear"><i class="bi bi-person-walking"></i><span>Footwear</span></a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a href="#" class="category-tile category-speaker"><i class="bi bi-speaker"></i><span>Speakers</span></a>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Newsletter Section -->
+        <section id="newsletter" class="newsletter-section">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <div class="newsletter-box h-100">
+                            <h2 class="news-title">Get deals before everyone else</h2>
+                            <p>Join the ShopNest newsletter for weekly offers and early access to sales.</p>
+
+                            <form class="newsletter-form d-flex flex-column flex-sm-row gap-2">
+                                <label for="email" class="visually-hidden">Email address</label>
+                                <input type="email" id="email" class="form-control form-control-lg" placeholder="you@example.com" required>
+                                <button type="submit" class="btn btn-brand btn-lg">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <aside class="col-lg-4">
+                        <ul class="policy list-unstyled h-100">
+                        <li><i class="bi bi-truck"></i> Free delivery over ₹999</li>
+                        <li><i class="bi bi-arrow-repeat"></i> 7-day easy returns</li>
+                        <li><i class="bi bi-shield-check"></i> Secure payments</li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Footer Section -->
+        <footer id="contact" class="site-footer">
+            <div class="container">
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h3 class="footer-title">About</h3>
+                        <p>ShopNest is a friendly online store bringing quality products to your door at fair prices.</p>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h3 class="footer-title">Quick Links</h3>
+                        <ul class="list-unstyled footer-links">
+                        <li><a href="#top">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#newsletter">Newsletter</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h3 class="footer-title">Contact</h3>
+                        <address class="mb-0">
+                            <p><i class="bi bi-geo-alt"></i> 12 Market Road, Chennai</p>
+                            <p><i class="bi bi-envelope"></i> hello@shopnest.com</p>
+                            <p><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                        </address>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h3 class="footer-title">Follow Us</h3>
+                        <div class="social d-flex gap-3">
+                            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+                <p class="copyright">© 2026 ShopNest. All rights reserved.</p>
+            </div>
+        </footer>
+
+     </main>
+
+    <!-- Bootstrap JS -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

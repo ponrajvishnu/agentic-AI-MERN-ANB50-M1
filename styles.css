@@ -1,0 +1,330 @@
+
+/** Common **/
+body { 
+    font-family: "DM Sans", system-ui, sans-serif; 
+    color: #12263a; 
+    line-height: 1.6; 
+}
+h1, h2, h3, .logo { 
+    font-family: "Bricolage Grotesque", "DM Sans", sans-serif; 
+}
+
+/** Header CSS **/
+.site-header{
+    background-color: #fff;
+}
+.navbar-nav{
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.logo { 
+    font-weight: 800; 
+    font-size: 1.6rem; 
+    color: #0e7c7b !important; 
+}
+.logo i { 
+    color: #ffb400; 
+}
+.nav-link { 
+    font-weight: 500; 
+    color: #12263a; 
+}
+.nav-link:hover, .nav-link.active { 
+    color: #0e7c7b; 
+}
+.search-form .form-control { 
+    border-radius: 99px 0 0 99px; 
+    min-width: 220px; 
+}
+.btn-search { 
+    background: #0e7c7b; 
+    color: #fff; 
+    border-radius: 0 99px 99px 0; 
+}
+.btn-search:hover { 
+    background: #0a5c5b; color: #fff; 
+}
+.cart-link { 
+    position: relative; 
+    font-size: 1.5rem; 
+    color: #12263a; 
+}
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    font-size: 10px;
+    border-radius: 99px;
+    background: #ffb400;
+    color: #12263a;
+    padding: 3px 8px;
+}
+
+/** Hero Banner CSS **/
+.hero {
+    min-height: 500px;
+    color: #fff;
+    background:
+    linear-gradient(100deg, rgba(18, 38, 58, .9) 35%, rgba(14, 124, 123, .55));
+}
+.hero-content { 
+    max-width: 620px; 
+}
+.hero h1 { 
+    font-size: 55px; 
+    font-weight: 800; 
+    line-height: 1.1; 
+    margin-bottom: 1rem; 
+}
+.hero .hero-content { 
+    color: #d6e2ea; 
+    margin-bottom: 2rem; 
+}
+.btn-brand {
+    background-color: #0e7c7b;
+    color: #fff;
+    border: 0;
+    font-weight: 700;
+    border-radius: 10px;
+}
+.btn-brand:hover, .btn-brand:focus-visible { 
+    background: #ffb400; 
+    color: #12263a; 
+}
+
+/** Products CSS **/
+.product-section {
+    padding: 5rem 0;
+}
+.section-title { 
+    font-weight: 800; 
+    font-size: 35px; 
+    margin-bottom: .25rem; 
+}
+.section-description { 
+    color: #5b6b7a; 
+    margin-bottom: 2.5rem; 
+}
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #dfe6ea;
+    border-radius: 14px;
+    overflow: hidden;
+}
+.product-card:hover { 
+    box-shadow: 0 10px 28px rgba(18, 38, 58, .14); 
+}
+.product-img {
+    position: relative;
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4.5rem;
+    color: rgba(255, 255, 255, .9);
+}
+.badge-sale {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #ffb400;
+    color: #12263a;
+    font-size: 10px;
+    padding: 4px 10px;
+    border-radius: 99px;
+}
+.product-body {
+    padding: 20px;
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* flex-grow: 1; */
+}
+h3.product-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+.stars {
+    color: #ffb400;
+    margin-bottom: 7px;
+}
+.stars span {
+    color: #5b6b7a;
+    font-size: 14px;
+    margin-left: 7px;
+}
+.price { 
+    margin-bottom: 1rem; 
+    margin-top: auto; 
+}
+.price del { 
+    color: #5b6b7a; 
+    margin-right: 7px; 
+}
+.price strong { 
+    font-size: 20px; 
+    color: #0a5c5b; 
+}
+.product-img.img-1 {
+    background: linear-gradient(135deg, #0e7c7b, #12263a);
+}
+.product-img.img-2 { 
+    background: linear-gradient(135deg, #3b6ea5, #12263a);
+}
+.product-img.img-3 { 
+    background: linear-gradient(135deg, #c8553d, #7a2e1f);
+}
+.product-img.img-4 { 
+    background: linear-gradient(135deg, #5f8f3e, #234016);
+}
+.product-img.img-5 { 
+    background: linear-gradient(135deg, #8a5a9e, #3b1f4a);
+}
+.product-img.img-6 { 
+    background: linear-gradient(135deg, #d98e04, #7a4b00);
+}
+
+/** Categories CSS **/
+.category-section {
+    background: #f4f7f8;
+    padding: 55px 0;
+}
+.category-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 190px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+}
+.category-electronics {
+    background: linear-gradient(135deg, #0e7c7b, #12263a);
+}
+.category-clothing {
+    background: linear-gradient(135deg, #c8553d, #7a2e1f);
+}
+.category-footwear {
+    background: linear-gradient(135deg, #5f8f3e, #234016);
+}
+.category-speaker {
+    background: linear-gradient(135deg, #8a5a9e, #3b1f4a);
+}
+.category-tile i {
+    font-size: 41px;
+}
+.category-tile:hover { 
+    transform: translateY(-4px); color: #fff; 
+}
+
+/** Newsletter CSS **/
+.newsletter-section {
+    padding: 5rem 0;
+}
+.newsletter-box {
+    background: #12263a;
+    color: #fff;
+    border-radius: 14px;
+    padding: 2.5rem;
+}
+.newsletter-box h2 {
+    font-weight: 800;
+}
+.newsletter-box p {
+    color: #c5d3dd;
+}
+.policy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    background: #f4f7f8;
+    border-radius: 14px;
+    padding: 2rem;
+    margin: 0;
+}
+.policy li {
+    font-weight: 500;
+}
+.policy i {
+    color: #0e7c7b;
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+/** Footer CSS **/
+.site-footer {
+    background: #0b1a29;
+    color: #b8c6d1;
+    padding: 64px 0 24px;
+}
+.footer-title {
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.footer-links li {
+    margin-bottom: 6px;
+}
+.site-footer a {
+    color: #b8c6d1;
+    text-decoration: none;
+}
+.site-footer a:hover {
+    color: #ffb400;
+}
+.site-footer address i {
+    color: #ffb400;
+    margin-right: 6px;
+}
+.social a {
+    font-size: 22px;
+}
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, .12);
+    margin: 40px 0 0;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media(max-width: 768px) {
+    .hero-content {
+        max-width: 100%;
+    }
+    
+    .product-section, .category-section, .newsletter-section {
+        padding: 3.5rem 0;
+    }
+}
+
+@media(max-width: 520px) {
+    .hero h1 {
+        font-size: 47px;
+    }
+    .hero .btn {
+        width: 100%;
+    }
+    .category-tile {
+        height: 140px;
+        font-size: 16px;
+    }
+    .newsletter-box {
+        padding: 1.75rem;
+    }
+    .site-footer {
+        text-align: center;
+    }
+    .social {
+        justify-content: center;
+    }
+}
