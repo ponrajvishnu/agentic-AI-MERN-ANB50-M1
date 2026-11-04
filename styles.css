@@ -307,7 +307,7 @@ h3.product-name {
     }
 }
 
-@media(max-width: 520px) {
+@media(max-width: 576px) {
     .hero h1 {
         font-size: 47px;
     }
