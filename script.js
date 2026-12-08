@@ -383,4 +383,7 @@ newsletterForm.addEventListener("submit", function(event) {
     event.preventDefault();
     newsletterForm.reset();
     newsletterForm.querySelector("button").textContent = "Subscribed!";
+    setTimeout(() => {
+        newsletterForm.querySelector("button").textContent = "Subscribe";
+    }, 1000);
 });
