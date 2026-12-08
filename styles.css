@@ -107,6 +107,17 @@ h1, h2, h3, .logo {
     color: #5b6b7a; 
     margin-bottom: 2.5rem; 
 }
+button.btn.btn-filter {
+    border: 1px solid #0e7c7b;
+    border-radius: 50px;
+    color: #0e7c7b;
+    padding: 6px 18px;
+    font-weight: 500;
+}
+button.btn.btn-filter.active {
+    background: #0e7c7b;
+    color: #fff;
+}
 .product-card {
     display: flex;
     flex-direction: column;
@@ -114,6 +125,7 @@ h1, h2, h3, .logo {
     border: 1px solid #dfe6ea;
     border-radius: 14px;
     overflow: hidden;
+    transition: box-shadow .2s;
 }
 .product-card:hover { 
     box-shadow: 0 10px 28px rgba(18, 38, 58, .14); 
@@ -169,24 +181,6 @@ h3.product-name {
     font-size: 20px; 
     color: #0a5c5b; 
 }
-.product-img.img-1 {
-    background: linear-gradient(135deg, #0e7c7b, #12263a);
-}
-.product-img.img-2 { 
-    background: linear-gradient(135deg, #3b6ea5, #12263a);
-}
-.product-img.img-3 { 
-    background: linear-gradient(135deg, #c8553d, #7a2e1f);
-}
-.product-img.img-4 { 
-    background: linear-gradient(135deg, #5f8f3e, #234016);
-}
-.product-img.img-5 { 
-    background: linear-gradient(135deg, #8a5a9e, #3b1f4a);
-}
-.product-img.img-6 { 
-    background: linear-gradient(135deg, #d98e04, #7a4b00);
-}
 
 /** Categories CSS **/
 .category-section {
@@ -206,16 +200,16 @@ h3.product-name {
     font-weight: 700;
     font-size: 18px;
 }
-.category-electronics {
+.category-tile.tile-1 {
     background: linear-gradient(135deg, #0e7c7b, #12263a);
 }
-.category-clothing {
+.category-tile.tile-2 {
     background: linear-gradient(135deg, #c8553d, #7a2e1f);
 }
-.category-footwear {
+.category-tile.tile-3 {
     background: linear-gradient(135deg, #5f8f3e, #234016);
 }
-.category-speaker {
+.category-tile.tile-4 {
     background: linear-gradient(135deg, #8a5a9e, #3b1f4a);
 }
 .category-tile i {
@@ -295,6 +289,33 @@ h3.product-name {
     padding-top: 20px;
     text-align: center;
     font-size: 14px;
+}
+
+/** Cart Items **/
+.cart-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #dfe6ea;
+}
+.cart-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+.cart-item-name {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+.cart-item .qty {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 700;
+}
+.cart-total {
+    border-top: 2px solid #12263a;
+    padding-top: 16px;
+    margin-top: 16px;
+    font-size: 20px;
 }
 
 @media(max-width: 768px) {
